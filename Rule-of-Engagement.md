@@ -1,4 +1,4 @@
-# How we work
+# How we work -----Revision needed
 We believe in strong opinions, loosly held. If you believe in something, make a case for it. But be reasonable enough to hear all sides, and make the decision that is best for Spectrio and our values.
 
 ## Branch Naming Conventions
@@ -55,7 +55,7 @@ Our preferred templating language in Rails is HAML. ERB is horrible and ugly.
 ## Better Errors
 Every Rails project we work on needs to have the better errors and binding of caller gems added to the development section of the gem file. This makes debugging code about 1000x easier. If you are unfamiliar with their use, please ask for a demo.
 
-## Byebug
+## Byebug 
 Sometimes we nee to debug something outside of the web. Rake tasks, scripts, etc. For those cases, we use byebug in all of our Ruby applications. To create a breakpoint add `byebug` into the code. Execute the code and it will pause with a live environment command prompt. More info about byebug here: https://github.com/deivid-rodriguez/byebug . If you prefer Pry (a similar gem), we are great with that too!
 
 ## ENV Variables
