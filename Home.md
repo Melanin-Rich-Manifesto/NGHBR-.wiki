@@ -19,7 +19,7 @@ We usually start our days anywhere between 8am and 9am. We usually call it a day
 
 Usually when you start a new job in an office, it's clear who does what. It's still nice to have a work buddy to ping when you don't know where to turn. So we set up a buddy system. When you start, you'll be assigned a buddy. They'll introduce themselves, and they're totally willing to point you in the right direction when you need it. Of course, everyone is available to help, but it's nice to have a dedicated best work friend.
 
-## Training Schedule
+## Training Schedule - should look into this
 
 During the first few weeks you will do a decent amount of pair programming. You will spend hours pairing, asking questions, etc. But, you may also be asked to do various setup/entry level tasks on your own. Please don't let yourself get bogged down or stuck for even a few minutes without asking for help. We want to keep you moving forward!
 
@@ -27,13 +27,17 @@ Plan to spend an hour or two pairing, then an hour or two on your own, then rins
 
 ## Equipment/Logins
 
-Your buddy helps you with day-to-day questions you might have, but someone on our Network Services team will help you set up all the accounts you need. 
-
-Before you start, we will order you a new laptop, any accessories you need, and an external keyboard, mouse, or monitor. Your first day will be filled with downloading software, testing credentials, etc. 
-
-Once you are setup and ready, we will start recommending Jira stories to you from the project boards.
+not sure it we need this.
 
 ## HR Stuffs
 
-Lynn (our VP of Human Resources) will work with you to get your on-boarding paperwork done. She will also explain benefits, pay schedule, PTO, Sick Time, Disability (long and short term), etc. Don't be afraid to ask her questions. She is super helpful!
-151.101.128.133
+need something here
+
+
+1) Know everybody’s skill set 
+2) “Project owner” dedicate specific tasks and deadlines
+3) Have specific goals and objectives
+4) Understand individuals capacity (some can help 1 hour a week some can help 4)
+4) Maintain communication (Specific agenda based meetings/ updates...short and to the point)
+5) Market, Market, Market
+6) Write excellent documentation (goes without saying)
